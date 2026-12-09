@@ -1,0 +1,86 @@
+{
+  "status": "completed",
+  "model_name": "cbow_seed42_epoch20",
+  "vector_path": "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/cbow.vec",
+  "vocabulary_size": 31081,
+  "embedding_dimension": 64,
+  "vector_sha256": "acf69235f2092a5e03bb3cc20a2ac2b027db4e90740a760356271a722dd26c6c",
+  "vector_bytes": 15167113,
+  "expected_sha256": "acf69235f2092a5e03bb3cc20a2ac2b027db4e90740a760356271a722dd26c6c",
+  "seed": 225040087,
+  "output_dir": "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/evaluation",
+  "reference_run": "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_10/evaluation",
+  "teacher_inputs": {
+    "knn_source": {
+      "path": "/Users/Developer/Project1or2/materials/03_evaluation_code/evaluateCD.py",
+      "sha256": "53e7dd148cf7b08424c12d54c383212db6f868d290083bf840a349ee2096d369"
+    },
+    "simlex": {
+      "path": "/Users/Developer/Project1or2/materials/04_evaluation_data/simlex-999.txt",
+      "sha256": "405394ffb7d25f6d0e3c041f87c9f27d29dc6b047506769953e85c4523b11685"
+    },
+    "analogy": {
+      "path": "/Users/Developer/Project1or2/materials/04_evaluation_data/analogical reasoning task.txt",
+      "sha256": "c5512ba1808d1dfe2b73f49276fe57a5b87482c6b617407a531912fec63194c1"
+    }
+  },
+  "python_executable": "/opt/anaconda3/envs/ai-cbow/bin/python",
+  "stages": {
+    "knn": {
+      "command": [
+        "/opt/anaconda3/envs/ai-cbow/bin/python",
+        "-u",
+        "/Users/Developer/Project1or2/src/evaluate_knn.py",
+        "--vector-path",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/cbow.vec",
+        "--seed",
+        "225040087",
+        "--expected-vector-sha256",
+        "acf69235f2092a5e03bb3cc20a2ac2b027db4e90740a760356271a722dd26c6c",
+        "--output-dir",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/evaluation/knn"
+      ],
+      "status": "completed",
+      "exit_code": 0
+    },
+    "simlex": {
+      "command": [
+        "/opt/anaconda3/envs/ai-cbow/bin/python",
+        "-u",
+        "/Users/Developer/Project1or2/src/evaluate_simlex.py",
+        "--vector-path",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/cbow.vec",
+        "--seed",
+        "225040087",
+        "--expected-vector-sha256",
+        "acf69235f2092a5e03bb3cc20a2ac2b027db4e90740a760356271a722dd26c6c",
+        "--data-path",
+        "/Users/Developer/Project1or2/materials/04_evaluation_data/simlex-999.txt",
+        "--output-dir",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/evaluation/simlex"
+      ],
+      "status": "completed",
+      "exit_code": 0
+    },
+    "analogy": {
+      "command": [
+        "/opt/anaconda3/envs/ai-cbow/bin/python",
+        "-u",
+        "/Users/Developer/Project1or2/src/evaluate_analogy.py",
+        "--vector-path",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/cbow.vec",
+        "--seed",
+        "225040087",
+        "--expected-vector-sha256",
+        "acf69235f2092a5e03bb3cc20a2ac2b027db4e90740a760356271a722dd26c6c",
+        "--data-path",
+        "/Users/Developer/Project1or2/materials/04_evaluation_data/analogical reasoning task.txt",
+        "--output-dir",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/evaluation/analogy"
+      ],
+      "status": "completed",
+      "exit_code": 0
+    }
+  },
+  "calculation_policy": "Call the accepted stage scripts unchanged except KNN path/output/seed parameterization; each stage applies its own validated OOV, precision, tie and sampling rules."
+}

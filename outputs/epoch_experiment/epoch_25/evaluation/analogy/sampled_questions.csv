@@ -1,0 +1,11 @@
+sample_order,original_line_number,category,group,original_question,A_original,B_original,C_original,D_original,A_lookup,B_lookup,C_lookup,D_lookup,coverage_status,missing_words,predicted_word,correct,cosine_predicted_to_retrieved,cosine_predicted_to_ground_truth
+1,17070,gram7-past-tense,Syntactic,spending spent predicting predicted,spending,spent,predicting,predicted,spending,spent,predicting,predicted,valid,,credited,Incorrect,0.49222043680129396,0.15556067652447775
+2,9442,gram1-adjective-to-adverb,Syntactic,professional professionally sudden suddenly,professional,professionally,sudden,suddenly,professional,professionally,sudden,suddenly,valid,,january,Incorrect,0.6199157335975436,0.055567077352449756
+3,14411,gram6-nationality-adjective,Syntactic,Brazil Brazilian Mexico Mexican,Brazil,Brazilian,Mexico,Mexican,brazil,brazilian,mexico,mexican,valid,,gmp,Incorrect,0.4763396263663324,0.3636231464464063
+4,13784,gram5-present-participle,Syntactic,run running slow slowing,run,running,slow,slowing,run,running,slow,slowing,valid,,sustainable,Incorrect,0.520746679758512,0.4753183016110193
+5,16402,gram7-past-tense,Syntactic,listening listened walking walked,listening,listened,walking,walked,listening,listened,walking,walked,valid,,terminating,Incorrect,0.5026007732065756,-0.01772648805950709
+6,426,capital-common-countries,Semantic,Rome Italy Beijing China,Rome,Italy,Beijing,China,rome,italy,beijing,china,valid,,locomotives,Incorrect,0.4992163667279576,0.3279484238157143
+7,15168,gram6-nationality-adjective,Syntactic,Korea Korean Israel Israeli,Korea,Korean,Israel,Israeli,korea,korean,israel,israeli,valid,,usp,Incorrect,0.4596013109381054,0.07168423577254729
+8,5457,currency,Semantic,Japan yen Brazil real,Japan,yen,Brazil,real,japan,yen,brazil,real,valid,,crowns,Incorrect,0.6191143906237095,-0.14536118104995754
+9,9383,gram1-adjective-to-adverb,Syntactic,possible possibly swift swiftly,possible,possibly,swift,swiftly,possible,possibly,swift,swiftly,valid,,williamson,Incorrect,0.4775369365844796,-0.10796259854116011
+10,16666,gram7-past-tense,Syntactic,running ran thinking thought,running,ran,thinking,thought,running,ran,thinking,thought,valid,,counted,Incorrect,0.5277633326984476,0.18817032737005482

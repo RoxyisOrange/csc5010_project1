@@ -1,0 +1,6 @@
+category,selection_status,original_line_number,A,B,C,ground_truth_D,predicted_word,correct,plot_data_file,search_figure,ground_truth_figure,ground_truth_skipped_duplicate
+capital-common-countries,selected,382,ottawa,canada,baghdad,iraq,mel,Incorrect,plot_data/capital-common-countries.json,figures/capital-common-countries_search.png,figures/capital-common-countries_ground_truth.png,False
+capital-world,selected,1627,cairo,egypt,kingston,jamaica,tapes,Incorrect,plot_data/capital-world.json,figures/capital-world_search.png,figures/capital-world_ground_truth.png,False
+currency,selected,5360,hungary,forint,nigeria,naira,ground,Incorrect,plot_data/currency.json,figures/currency_search.png,figures/currency_ground_truth.png,False
+city-in-state,selected,8179,akron,ohio,oakland,california,....................,Incorrect,plot_data/city-in-state.json,figures/city-in-state_search.png,figures/city-in-state_ground_truth.png,False
+family,selected,8582,he,she,brothers,sisters,bros,Incorrect,plot_data/family.json,figures/family_search.png,figures/family_ground_truth.png,False

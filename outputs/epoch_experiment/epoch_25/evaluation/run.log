@@ -1,0 +1,95 @@
+[2026-12-09T05:50:27.005327+00:00] Starting cbow_seed42_epoch25; vector SHA-256 c103e98e5fd0cf51e492b075a4ca0245045b27c4af4a5e72f238448c28598230
+[2026-12-09T05:50:27.005494+00:00] Vocabulary 31081, dimension 64, seed 225040087
+[2026-12-09T05:50:27.005745+00:00] Stage knn: /opt/anaconda3/envs/ai-cbow/bin/python -u /Users/Developer/Project1or2/src/evaluate_knn.py --vector-path /Users/Developer/Project1or2/outputs/epoch_experiment/epoch_25/cbow.vec --seed 225040087 --expected-vector-sha256 c103e98e5fd0cf51e492b075a4ca0245045b27c4af4a5e72f238448c28598230 --output-dir /Users/Developer/Project1or2/outputs/epoch_experiment/epoch_25/evaluation/knn
+{
+  "formal_vector_sha256": "c103e98e5fd0cf51e492b075a4ca0245045b27c4af4a5e72f238448c28598230",
+  "valid_queries": 49,
+  "oov_queries": [
+    "realm"
+  ],
+  "neighbor_records": 490,
+  "overall_mean_top10_cosine": 0.51754927309077,
+  "sampled_queries": [
+    "police",
+    "happy",
+    "politics",
+    "war"
+  ],
+  "figures": [
+    "figures/knn_01_police.png",
+    "figures/knn_02_happy.png",
+    "figures/knn_03_politics.png",
+    "figures/knn_04_war.png"
+  ]
+}
+[2026-12-09T05:50:29.242062+00:00] Stage knn exit code: 0
+[2026-12-09T05:50:29.242635+00:00] Stage simlex: /opt/anaconda3/envs/ai-cbow/bin/python -u /Users/Developer/Project1or2/src/evaluate_simlex.py --vector-path /Users/Developer/Project1or2/outputs/epoch_experiment/epoch_25/cbow.vec --seed 225040087 --expected-vector-sha256 c103e98e5fd0cf51e492b075a4ca0245045b27c4af4a5e72f238448c28598230 --data-path /Users/Developer/Project1or2/materials/04_evaluation_data/simlex-999.txt --output-dir /Users/Developer/Project1or2/outputs/epoch_experiment/epoch_25/evaluation/simlex
+{
+  "vector_sha256": "c103e98e5fd0cf51e492b075a4ca0245045b27c4af4a5e72f238448c28598230",
+  "total_pairs": 999,
+  "valid_pairs": 680,
+  "oov_pairs": 319,
+  "coverage_percent": 68.06806806806807,
+  "spearman": 0.12443895636021005,
+  "raw_scaled_spearman_difference": 0.0,
+  "sampled_original_line_numbers": [
+    772,
+    324,
+    594,
+    565,
+    730,
+    850,
+    22,
+    645,
+    127,
+    932,
+    320,
+    748,
+    670,
+    785,
+    312,
+    441,
+    907,
+    781,
+    364,
+    497
+  ]
+}
+[2026-12-09T05:50:31.200125+00:00] Stage simlex exit code: 0
+[2026-12-09T05:50:31.200642+00:00] Stage analogy: /opt/anaconda3/envs/ai-cbow/bin/python -u /Users/Developer/Project1or2/src/evaluate_analogy.py --vector-path /Users/Developer/Project1or2/outputs/epoch_experiment/epoch_25/cbow.vec --seed 225040087 --expected-vector-sha256 c103e98e5fd0cf51e492b075a4ca0245045b27c4af4a5e72f238448c28598230 --data-path "/Users/Developer/Project1or2/materials/04_evaluation_data/analogical reasoning task.txt" --output-dir /Users/Developer/Project1or2/outputs/epoch_experiment/epoch_25/evaluation/analogy
+Evaluable questions: 8591; CPU search batches: 68
+Search batch 20/68 complete
+Search batch 40/68 complete
+Search batch 60/68 complete
+Search batch 68/68 complete
+{
+  "vector_sha256": "c103e98e5fd0cf51e492b075a4ca0245045b27c4af4a5e72f238448c28598230",
+  "total_questions": 19544,
+  "valid_questions": 8591,
+  "oov_questions": 10953,
+  "coverage_fraction": 0.43957224723700367,
+  "correct_predictions": 146,
+  "top1_accuracy": 0.016994529158421603,
+  "sampled_line_numbers": [
+    17070,
+    9442,
+    14411,
+    13784,
+    16402,
+    426,
+    15168,
+    5457,
+    9383,
+    16666
+  ],
+  "plot_cases": {
+    "capital-common-countries": 382,
+    "capital-world": 1627,
+    "currency": 5360,
+    "city-in-state": 8179,
+    "family": 8582
+  },
+  "figure_count": 10
+}
+[2026-12-09T05:50:35.319723+00:00] Stage analogy exit code: 0
+[2026-12-09T05:50:36.065965+00:00] All three evaluations completed; summary files written

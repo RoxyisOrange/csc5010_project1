@@ -1,0 +1,31 @@
+{
+  "seed": 225040087,
+  "seed_policy": "Project reproducibility convention; not required by the teacher for SimLex",
+  "rng": "independent Python random.Random(seed)",
+  "method": "sample(valid_pairs_in_original_file_order, k=20) without replacement",
+  "sampling_pool": "all pairs where both lowercase lookup words are in the vector vocabulary",
+  "sampling_pool_size": 680,
+  "sample_size": 20,
+  "selected_original_line_numbers_in_draw_order": [
+    772,
+    324,
+    594,
+    565,
+    730,
+    850,
+    22,
+    645,
+    127,
+    932,
+    320,
+    748,
+    670,
+    785,
+    312,
+    441,
+    907,
+    781,
+    364,
+    497
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "police": {
+    "figure": "figures/knn_01_police.png",
+    "mean_top10_cosine": 0.479949815822257,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "foodstuffs",
+        "cosine_similarity": 0.5423177792422407
+      },
+      {
+        "rank": 2,
+        "neighbor": "multiyear",
+        "cosine_similarity": 0.5076364176585276
+      },
+      {
+        "rank": 3,
+        "neighbor": "gd",
+        "cosine_similarity": 0.4772679513532525
+      },
+      {
+        "rank": 4,
+        "neighbor": "liquors",
+        "cosine_similarity": 0.4752068712334176
+      },
+      {
+        "rank": 5,
+        "neighbor": "lesly",
+        "cosine_similarity": 0.47424709986015456
+      },
+      {
+        "rank": 6,
+        "neighbor": "incapable",
+        "cosine_similarity": 0.4723357841216341
+      },
+      {
+        "rank": 7,
+        "neighbor": "quibble",
+        "cosine_similarity": 0.47185869227774524
+      },
+      {
+        "rank": 8,
+        "neighbor": "troll",
+        "cosine_similarity": 0.4699332627058653
+      },
+      {
+        "rank": 9,
+        "neighbor": "becomleted",
+        "cosine_similarity": 0.46349598717441687
+      },
+      {
+        "rank": 10,
+        "neighbor": "unlikey",
+        "cosine_similarity": 0.4451983125953153
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  },
+  "happy": {
+    "figure": "figures/knn_02_happy.png",
+    "mean_top10_cosine": 0.6068129217576256,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "satisfied",
+        "cosine_similarity": 0.6968490656322043
+      },
+      {
+        "rank": 2,
+        "neighbor": "pleased",
+        "cosine_similarity": 0.6965918318055601
+      },
+      {
+        "rank": 3,
+        "neighbor": "impressed",
+        "cosine_similarity": 0.6443164946146177
+      },
+      {
+        "rank": 4,
+        "neighbor": "compatible",
+        "cosine_similarity": 0.6316358465111865
+      },
+      {
+        "rank": 5,
+        "neighbor": "comfortable",
+        "cosine_similarity": 0.5938550982626523
+      },
+      {
+        "rank": 6,
+        "neighbor": "consistent",
+        "cosine_similarity": 0.5821813260956565
+      },
+      {
+        "rank": 7,
+        "neighbor": "unhappy",
+        "cosine_similarity": 0.5769148482451041
+      },
+      {
+        "rank": 8,
+        "neighbor": "sure",
+        "cosine_similarity": 0.5639768789002063
+      },
+      {
+        "rank": 9,
+        "neighbor": "constructive",
+        "cosine_similarity": 0.5422496726386247
+      },
+      {
+        "rank": 10,
+        "neighbor": "negotiating",
+        "cosine_similarity": 0.5395581548704431
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  },
+  "politics": {
+    "figure": "figures/knn_03_politics.png",
+    "mean_top10_cosine": 0.5046775517242816,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "tk",
+        "cosine_similarity": 0.5877399951299788
+      },
+      {
+        "rank": 2,
+        "neighbor": "sunstates",
+        "cosine_similarity": 0.5186861310384306
+      },
+      {
+        "rank": 3,
+        "neighbor": "investigate",
+        "cosine_similarity": 0.5066960491892095
+      },
+      {
+        "rank": 4,
+        "neighbor": "quarries",
+        "cosine_similarity": 0.5048673592136564
+      },
+      {
+        "rank": 5,
+        "neighbor": "minimise",
+        "cosine_similarity": 0.5026290130674846
+      },
+      {
+        "rank": 6,
+        "neighbor": "humbrol",
+        "cosine_similarity": 0.4964194979310226
+      },
+      {
+        "rank": 7,
+        "neighbor": "relation",
+        "cosine_similarity": 0.4908870109080147
+      },
+      {
+        "rank": 8,
+        "neighbor": "visionary",
+        "cosine_similarity": 0.4825091334424025
+      },
+      {
+        "rank": 9,
+        "neighbor": "specifics",
+        "cosine_similarity": 0.4789750032358417
+      },
+      {
+        "rank": 10,
+        "neighbor": "bmd",
+        "cosine_similarity": 0.47736632408677404
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  },
+  "war": {
+    "figure": "figures/knn_04_war.png",
+    "mean_top10_cosine": 0.4788861206490405,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "distorting",
+        "cosine_similarity": 0.519612726429988
+      },
+      {
+        "rank": 2,
+        "neighbor": "axis",
+        "cosine_similarity": 0.5183908975532155
+      },
+      {
+        "rank": 3,
+        "neighbor": "govt",
+        "cosine_similarity": 0.4997590888315727
+      },
+      {
+        "rank": 4,
+        "neighbor": "paz",
+        "cosine_similarity": 0.48176818210658073
+      },
+      {
+        "rank": 5,
+        "neighbor": "row",
+        "cosine_similarity": 0.47641046021804884
+      },
+      {
+        "rank": 6,
+        "neighbor": "calculating",
+        "cosine_similarity": 0.4672424832991298
+      },
+      {
+        "rank": 7,
+        "neighbor": "verging",
+        "cosine_similarity": 0.463934405850212
+      },
+      {
+        "rank": 8,
+        "neighbor": "clash",
+        "cosine_similarity": 0.4582652347792485
+      },
+      {
+        "rank": 9,
+        "neighbor": "mini",
+        "cosine_similarity": 0.45586473413048195
+      },
+      {
+        "rank": 10,
+        "neighbor": "wim",
+        "cosine_similarity": 0.4476129932919267
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  }
+}

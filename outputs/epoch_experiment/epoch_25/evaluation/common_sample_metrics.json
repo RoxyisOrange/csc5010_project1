@@ -1,0 +1,48 @@
+{
+  "scope": "Intersection of valid teacher queries/pairs/questions; formal full-valid-set metrics remain in all_metrics.json",
+  "candidate_set_note": "For different vocabularies, matching KNN queries and analogy questions does not by itself make their candidate vocabularies identical; do not attribute remaining differences solely to vector quality.",
+  "same_vector_sha256": false,
+  "common_counts": {
+    "knn_queries": 49,
+    "simlex_original_line_numbers": 680,
+    "analogy_original_line_numbers": 8591
+  },
+  "current": {
+    "knn_mean_cosine": 0.51754927309077,
+    "simlex_spearman": 0.12443895636021005,
+    "analogy_correct": 146,
+    "analogy_accuracy": 0.016994529158421603,
+    "semantic": {
+      "valid": 3091,
+      "correct": 40,
+      "accuracy": 0.012940795858945324
+    },
+    "syntactic": {
+      "valid": 5500,
+      "correct": 106,
+      "accuracy": 0.01927272727272727
+    }
+  },
+  "reference": {
+    "knn_mean_cosine": 0.49248627086496843,
+    "simlex_spearman": 0.09464502701915525,
+    "analogy_correct": 44,
+    "analogy_accuracy": 0.005121638924455826,
+    "semantic": {
+      "valid": 3091,
+      "correct": 8,
+      "accuracy": 0.002588159171789065
+    },
+    "syntactic": {
+      "valid": 5500,
+      "correct": 36,
+      "accuracy": 0.006545454545454545
+    }
+  },
+  "random_display_samples_comparable": {
+    "knn": true,
+    "simlex": true,
+    "analogy": true,
+    "plot_cases": true
+  }
+}
