@@ -1,0 +1,132 @@
+[
+  {
+    "category": "capital-common-countries",
+    "original_line_number": 382,
+    "plot_data_file": "plot_data/capital-common-countries.json",
+    "plot_data_sha256": "c7e0b6bb9383f37a178f9efe9ecb21fad4fc95be35355c38743c963f70c12a60",
+    "vector_dimension": 64,
+    "mode": "search",
+    "figure": "figures/capital-common-countries_search.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "retrieved_word_vector"
+    ]
+  },
+  {
+    "category": "capital-common-countries",
+    "original_line_number": 382,
+    "plot_data_file": "plot_data/capital-common-countries.json",
+    "plot_data_sha256": "c7e0b6bb9383f37a178f9efe9ecb21fad4fc95be35355c38743c963f70c12a60",
+    "vector_dimension": 64,
+    "mode": "ground_truth",
+    "figure": "figures/capital-common-countries_ground_truth.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "ground_truth_vector"
+    ]
+  },
+  {
+    "category": "capital-world",
+    "original_line_number": 1627,
+    "plot_data_file": "plot_data/capital-world.json",
+    "plot_data_sha256": "5700a88ff239f4d3190ffd330f611b6f00f8fd3b6acf9b2f669d5d0d5f0ad518",
+    "vector_dimension": 64,
+    "mode": "search",
+    "figure": "figures/capital-world_search.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "retrieved_word_vector"
+    ]
+  },
+  {
+    "category": "capital-world",
+    "original_line_number": 1627,
+    "plot_data_file": "plot_data/capital-world.json",
+    "plot_data_sha256": "5700a88ff239f4d3190ffd330f611b6f00f8fd3b6acf9b2f669d5d0d5f0ad518",
+    "vector_dimension": 64,
+    "mode": "ground_truth",
+    "figure": "figures/capital-world_ground_truth.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "ground_truth_vector"
+    ]
+  },
+  {
+    "category": "currency",
+    "original_line_number": 5360,
+    "plot_data_file": "plot_data/currency.json",
+    "plot_data_sha256": "0cea5c4134fe5435b4c22a484e4d8ca641a08d6ed6ca3df959324375a5f4da7b",
+    "vector_dimension": 64,
+    "mode": "search",
+    "figure": "figures/currency_search.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "retrieved_word_vector"
+    ]
+  },
+  {
+    "category": "currency",
+    "original_line_number": 5360,
+    "plot_data_file": "plot_data/currency.json",
+    "plot_data_sha256": "0cea5c4134fe5435b4c22a484e4d8ca641a08d6ed6ca3df959324375a5f4da7b",
+    "vector_dimension": 64,
+    "mode": "ground_truth",
+    "figure": "figures/currency_ground_truth.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "ground_truth_vector"
+    ]
+  },
+  {
+    "category": "city-in-state",
+    "original_line_number": 8179,
+    "plot_data_file": "plot_data/city-in-state.json",
+    "plot_data_sha256": "0013847fbaa37a6960f77d88b6bcf96a8b0b10a4ccd29d05577b17add3706cd9",
+    "vector_dimension": 64,
+    "mode": "search",
+    "figure": "figures/city-in-state_search.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "retrieved_word_vector"
+    ]
+  },
+  {
+    "category": "city-in-state",
+    "original_line_number": 8179,
+    "plot_data_file": "plot_data/city-in-state.json",
+    "plot_data_sha256": "0013847fbaa37a6960f77d88b6bcf96a8b0b10a4ccd29d05577b17add3706cd9",
+    "vector_dimension": 64,
+    "mode": "ground_truth",
+    "figure": "figures/city-in-state_ground_truth.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "ground_truth_vector"
+    ]
+  },
+  {
+    "category": "family",
+    "original_line_number": 8582,
+    "plot_data_file": "plot_data/family.json",
+    "plot_data_sha256": "b523386f0118d6a626976cf9b7bf470334dd1213250b779bd722951492dc5415",
+    "vector_dimension": 64,
+    "mode": "search",
+    "figure": "figures/family_search.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "retrieved_word_vector"
+    ]
+  },
+  {
+    "category": "family",
+    "original_line_number": 8582,
+    "plot_data_file": "plot_data/family.json",
+    "plot_data_sha256": "b523386f0118d6a626976cf9b7bf470334dd1213250b779bd722951492dc5415",
+    "vector_dimension": 64,
+    "mode": "ground_truth",
+    "figure": "figures/family_ground_truth.png",
+    "displayed_vector_keys": [
+      "predicted_vector",
+      "ground_truth_vector"
+    ]
+  }
+]

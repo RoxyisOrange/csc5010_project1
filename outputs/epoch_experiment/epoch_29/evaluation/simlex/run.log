@@ -1,0 +1,31 @@
+{
+  "vector_sha256": "a001d3cf9e8254ffc1f1a6661b7307f4d07b2c09965f067840ddbc2d0bcd3c7c",
+  "total_pairs": 999,
+  "valid_pairs": 680,
+  "oov_pairs": 319,
+  "coverage_percent": 68.06806806806807,
+  "spearman": 0.1258830381910705,
+  "raw_scaled_spearman_difference": 0.0,
+  "sampled_original_line_numbers": [
+    772,
+    324,
+    594,
+    565,
+    730,
+    850,
+    22,
+    645,
+    127,
+    932,
+    320,
+    748,
+    670,
+    785,
+    312,
+    441,
+    907,
+    781,
+    364,
+    497
+  ]
+}

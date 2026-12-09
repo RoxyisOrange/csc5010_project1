@@ -1,0 +1,229 @@
+{
+  "status": "completed",
+  "seed": 225040087,
+  "runs": [
+    {
+      "epoch": 10,
+      "command": [
+        "/opt/anaconda3/envs/ai-cbow/bin/python",
+        "-u",
+        "/Users/Developer/Project1or2/src/evaluate_all.py",
+        "--vector-path",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_10/cbow.vec",
+        "--output-dir",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_10/evaluation",
+        "--model-name",
+        "cbow_seed42_epoch10",
+        "--seed",
+        "225040087",
+        "--expected-sha256",
+        "7ad4b08a93630971598edeadeecf8719d6f27153b7d44c91e055ac0e0c3e39e0"
+      ],
+      "started_at_utc": "2026-12-09T05:49:57.723505+00:00",
+      "ended_at_utc": "2026-12-09T05:50:07.543447+00:00",
+      "pipeline_wall_seconds": 9.81986291706562,
+      "exit_code": 0,
+      "output_dir": "outputs/epoch_experiment/epoch_10/evaluation",
+      "pipeline_status": "completed",
+      "stage_exit_codes": {
+        "knn": 0,
+        "simlex": 0,
+        "analogy": 0
+      },
+      "stage_wall_seconds": {
+        "knn": {
+          "wall_seconds": 2.99689,
+          "exit_code": 0
+        },
+        "simlex": {
+          "wall_seconds": 2.332738,
+          "exit_code": 0
+        },
+        "analogy": {
+          "wall_seconds": 4.153069,
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "epoch": 15,
+      "command": [
+        "/opt/anaconda3/envs/ai-cbow/bin/python",
+        "-u",
+        "/Users/Developer/Project1or2/src/evaluate_all.py",
+        "--vector-path",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_15/cbow.vec",
+        "--output-dir",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_15/evaluation",
+        "--model-name",
+        "cbow_seed42_epoch15",
+        "--seed",
+        "225040087",
+        "--expected-sha256",
+        "8f315c8e0d5f329a6904a824ac32e7e4ab1a30412e540b5d27c419268b81bf6f",
+        "--reference-run",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_10/evaluation"
+      ],
+      "started_at_utc": "2026-12-09T05:50:07.544510+00:00",
+      "ended_at_utc": "2026-12-09T05:50:17.153118+00:00",
+      "pipeline_wall_seconds": 9.608549874974415,
+      "exit_code": 0,
+      "output_dir": "outputs/epoch_experiment/epoch_15/evaluation",
+      "pipeline_status": "completed",
+      "stage_exit_codes": {
+        "knn": 0,
+        "simlex": 0,
+        "analogy": 0
+      },
+      "stage_wall_seconds": {
+        "knn": {
+          "wall_seconds": 2.291885,
+          "exit_code": 0
+        },
+        "simlex": {
+          "wall_seconds": 2.098136,
+          "exit_code": 0
+        },
+        "analogy": {
+          "wall_seconds": 4.097864,
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "epoch": 20,
+      "command": [
+        "/opt/anaconda3/envs/ai-cbow/bin/python",
+        "-u",
+        "/Users/Developer/Project1or2/src/evaluate_all.py",
+        "--vector-path",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/cbow.vec",
+        "--output-dir",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_20/evaluation",
+        "--model-name",
+        "cbow_seed42_epoch20",
+        "--seed",
+        "225040087",
+        "--expected-sha256",
+        "acf69235f2092a5e03bb3cc20a2ac2b027db4e90740a760356271a722dd26c6c",
+        "--reference-run",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_10/evaluation"
+      ],
+      "started_at_utc": "2026-12-09T05:50:17.154049+00:00",
+      "ended_at_utc": "2026-12-09T05:50:26.680904+00:00",
+      "pipeline_wall_seconds": 9.526768875075504,
+      "exit_code": 0,
+      "output_dir": "outputs/epoch_experiment/epoch_20/evaluation",
+      "pipeline_status": "completed",
+      "stage_exit_codes": {
+        "knn": 0,
+        "simlex": 0,
+        "analogy": 0
+      },
+      "stage_wall_seconds": {
+        "knn": {
+          "wall_seconds": 2.274128,
+          "exit_code": 0
+        },
+        "simlex": {
+          "wall_seconds": 1.992608,
+          "exit_code": 0
+        },
+        "analogy": {
+          "wall_seconds": 4.154005,
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "epoch": 25,
+      "command": [
+        "/opt/anaconda3/envs/ai-cbow/bin/python",
+        "-u",
+        "/Users/Developer/Project1or2/src/evaluate_all.py",
+        "--vector-path",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_25/cbow.vec",
+        "--output-dir",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_25/evaluation",
+        "--model-name",
+        "cbow_seed42_epoch25",
+        "--seed",
+        "225040087",
+        "--expected-sha256",
+        "c103e98e5fd0cf51e492b075a4ca0245045b27c4af4a5e72f238448c28598230",
+        "--reference-run",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_10/evaluation"
+      ],
+      "started_at_utc": "2026-12-09T05:50:26.681756+00:00",
+      "ended_at_utc": "2026-12-09T05:50:36.117098+00:00",
+      "pipeline_wall_seconds": 9.435270916903391,
+      "exit_code": 0,
+      "output_dir": "outputs/epoch_experiment/epoch_25/evaluation",
+      "pipeline_status": "completed",
+      "stage_exit_codes": {
+        "knn": 0,
+        "simlex": 0,
+        "analogy": 0
+      },
+      "stage_wall_seconds": {
+        "knn": {
+          "wall_seconds": 2.236317,
+          "exit_code": 0
+        },
+        "simlex": {
+          "wall_seconds": 1.95749,
+          "exit_code": 0
+        },
+        "analogy": {
+          "wall_seconds": 4.119081,
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "epoch": 29,
+      "command": [
+        "/opt/anaconda3/envs/ai-cbow/bin/python",
+        "-u",
+        "/Users/Developer/Project1or2/src/evaluate_all.py",
+        "--vector-path",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_29/cbow.vec",
+        "--output-dir",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_29/evaluation",
+        "--model-name",
+        "cbow_seed42_epoch29",
+        "--seed",
+        "225040087",
+        "--expected-sha256",
+        "a001d3cf9e8254ffc1f1a6661b7307f4d07b2c09965f067840ddbc2d0bcd3c7c",
+        "--reference-run",
+        "/Users/Developer/Project1or2/outputs/epoch_experiment/epoch_10/evaluation"
+      ],
+      "started_at_utc": "2026-12-09T05:50:36.118544+00:00",
+      "ended_at_utc": "2026-12-09T05:50:45.557944+00:00",
+      "pipeline_wall_seconds": 9.439319167053327,
+      "exit_code": 0,
+      "output_dir": "outputs/epoch_experiment/epoch_29/evaluation",
+      "pipeline_status": "completed",
+      "stage_exit_codes": {
+        "knn": 0,
+        "simlex": 0,
+        "analogy": 0
+      },
+      "stage_wall_seconds": {
+        "knn": {
+          "wall_seconds": 2.249128,
+          "exit_code": 0
+        },
+        "simlex": {
+          "wall_seconds": 1.936562,
+          "exit_code": 0
+        },
+        "analogy": {
+          "wall_seconds": 4.123126,
+          "exit_code": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "training_loop_perf_counter_seconds_sum": 1745.240219831816,
+  "process_perf_counter_seconds": 1775.796784749953,
+  "timestamp_wall_seconds": 2044.482606,
+  "timestamp_minus_perf_counter_seconds": 268.68582125004696,
+  "timestamp_source": "training_config.json started_at and completed_at",
+  "interpretation": "The two observed clock measures differ. Cause was not independently measured; do not infer uninterrupted wall-clock runtime or a specific system sleep event from either value alone.",
+  "device_sync_policy": "torch.mps.synchronize() after each epoch and before checkpoint export",
+  "epoch_timer_scope": "DataLoader iteration, CPU-to-MPS transfers, forward/loss/backward/optimizer and end-of-epoch MPS synchronization; checkpoint serialization and vector export excluded"
+}

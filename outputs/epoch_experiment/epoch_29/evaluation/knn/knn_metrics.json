@@ -1,0 +1,41 @@
+{
+  "formal_vector": "outputs/epoch_experiment/epoch_29/cbow.vec",
+  "formal_vector_sha256": "a001d3cf9e8254ffc1f1a6661b7307f4d07b2c09965f067840ddbc2d0bcd3c7c",
+  "teacher_query_source": "materials/03_evaluation_code/evaluateCD.py",
+  "teacher_query_source_sha256": "53e7dd148cf7b08424c12d54c383212db6f868d290083bf840a349ee2096d369",
+  "requested_queries": 50,
+  "valid_queries": 49,
+  "oov_queries": 1,
+  "oov_words": [
+    "realm"
+  ],
+  "coverage_fraction": 0.98,
+  "coverage_percent": 98.0,
+  "neighbors_per_valid_query": 10,
+  "neighbor_records": 490,
+  "overall_mean_top10_cosine": 0.5189574383478162,
+  "overall_mean_denominator": 49,
+  "candidate_policy": "All 31081 vocabulary entries, including special tokens; explicitly exclude only the query itself, matching the teacher's whole-embedding search.",
+  "candidate_vocabulary_size_before_self_exclusion": 31081,
+  "special_tokens_retained": [
+    "<unk>",
+    "<pad>",
+    "<bos>",
+    "<eos>"
+  ],
+  "similarity_method": "L2-normalized float64 CPU matrix product for 49 queries against all vocabulary vectors loaded with original utils.load_pretrained",
+  "tie_break": "descending cosine; for exact ties, ascending original vocabulary index (stable argsort)",
+  "sample_seed": 225040087,
+  "sampled_queries": [
+    "police",
+    "happy",
+    "politics",
+    "war"
+  ],
+  "figures": [
+    "figures/knn_01_police.png",
+    "figures/knn_02_happy.png",
+    "figures/knn_03_politics.png",
+    "figures/knn_04_war.png"
+  ]
+}

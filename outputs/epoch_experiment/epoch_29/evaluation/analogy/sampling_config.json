@@ -1,0 +1,46 @@
+{
+  "seed": 225040087,
+  "seed_policy": "Project reproducibility convention; teacher only requires random examples",
+  "random_questions": {
+    "rng": "independent Python random.Random(seed)",
+    "method": "sample(all valid questions in original file order, k=10) without replacement",
+    "pool_size": 8591,
+    "selected_original_line_numbers_in_draw_order": [
+      17070,
+      9442,
+      14411,
+      13784,
+      16402,
+      426,
+      15168,
+      5457,
+      9383,
+      16666
+    ]
+  },
+  "plot_cases": {
+    "rng": "separate Python random.Random(seed)",
+    "method": "iterate the five semantic categories in teacher order; choice(valid questions within each category in original file order)",
+    "categories": [
+      "capital-common-countries",
+      "capital-world",
+      "currency",
+      "city-in-state",
+      "family"
+    ],
+    "pool_sizes": {
+      "capital-common-countries": 342,
+      "capital-world": 863,
+      "currency": 236,
+      "city-in-state": 1630,
+      "family": 20
+    },
+    "selected_original_line_numbers": {
+      "capital-common-countries": 382,
+      "capital-world": 1627,
+      "currency": 5360,
+      "city-in-state": 8179,
+      "family": 8582
+    }
+  }
+}
