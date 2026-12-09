@@ -1,0 +1,21 @@
+{
+  "formal_vector_sha256": "8f315c8e0d5f329a6904a824ac32e7e4ab1a30412e540b5d27c419268b81bf6f",
+  "valid_queries": 49,
+  "oov_queries": [
+    "realm"
+  ],
+  "neighbor_records": 490,
+  "overall_mean_top10_cosine": 0.5055279387979619,
+  "sampled_queries": [
+    "police",
+    "happy",
+    "politics",
+    "war"
+  ],
+  "figures": [
+    "figures/knn_01_police.png",
+    "figures/knn_02_happy.png",
+    "figures/knn_03_politics.png",
+    "figures/knn_04_war.png"
+  ]
+}

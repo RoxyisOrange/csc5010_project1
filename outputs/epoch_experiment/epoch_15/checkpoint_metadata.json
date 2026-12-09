@@ -1,0 +1,13 @@
+{
+  "epoch": 15,
+  "checkpoint": "epoch_15/checkpoint.pt",
+  "checkpoint_sha256": "de4561d10710a7fdb9ef1d67108eb1efba7e5d1bc68e56f314aa06f67dfa9718",
+  "checkpoint_bytes": 48657609,
+  "vector": "epoch_15/cbow.vec",
+  "vector_sha256": "8f315c8e0d5f329a6904a824ac32e7e4ab1a30412e540b5d27c419268b81bf6f",
+  "vector_bytes": 15165884,
+  "saved_at": "2026-12-08T23:27:55.226559+08:00",
+  "mean_batch_loss": 3.874510920638505,
+  "stop_reason": "",
+  "vocabulary_sha256": "d0ceb4418700a979589e14dec6717f51306eb12e08e0732023fa0cd353783aef"
+}

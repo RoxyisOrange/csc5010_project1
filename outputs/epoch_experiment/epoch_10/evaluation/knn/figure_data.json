@@ -1,0 +1,246 @@
+{
+  "police": {
+    "figure": "figures/knn_01_police.png",
+    "mean_top10_cosine": 0.4744583401164921,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "becomleted",
+        "cosine_similarity": 0.5649844634722075
+      },
+      {
+        "rank": 2,
+        "neighbor": "incapable",
+        "cosine_similarity": 0.5321770335224033
+      },
+      {
+        "rank": 3,
+        "neighbor": "quibble",
+        "cosine_similarity": 0.48184344770355625
+      },
+      {
+        "rank": 4,
+        "neighbor": "zama",
+        "cosine_similarity": 0.46965223187072175
+      },
+      {
+        "rank": 5,
+        "neighbor": "foodstuffs",
+        "cosine_similarity": 0.46615202398857253
+      },
+      {
+        "rank": 6,
+        "neighbor": "574",
+        "cosine_similarity": 0.4553000460699554
+      },
+      {
+        "rank": 7,
+        "neighbor": "length",
+        "cosine_similarity": 0.4550185513216749
+      },
+      {
+        "rank": 8,
+        "neighbor": "permanence",
+        "cosine_similarity": 0.44087486724157776
+      },
+      {
+        "rank": 9,
+        "neighbor": "madison",
+        "cosine_similarity": 0.43946936119586416
+      },
+      {
+        "rank": 10,
+        "neighbor": "master",
+        "cosine_similarity": 0.4391113747783881
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  },
+  "happy": {
+    "figure": "figures/knn_02_happy.png",
+    "mean_top10_cosine": 0.5045640148207158,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "pleased",
+        "cosine_similarity": 0.5541243250988305
+      },
+      {
+        "rank": 2,
+        "neighbor": "satisfied",
+        "cosine_similarity": 0.5417689818588142
+      },
+      {
+        "rank": 3,
+        "neighbor": "negotiating",
+        "cosine_similarity": 0.5103746091824577
+      },
+      {
+        "rank": 4,
+        "neighbor": "sure",
+        "cosine_similarity": 0.5051443816767296
+      },
+      {
+        "rank": 5,
+        "neighbor": "consistent",
+        "cosine_similarity": 0.5027272392367206
+      },
+      {
+        "rank": 6,
+        "neighbor": "coincide",
+        "cosine_similarity": 0.49097753001333805
+      },
+      {
+        "rank": 7,
+        "neighbor": "compatible",
+        "cosine_similarity": 0.4889713231131213
+      },
+      {
+        "rank": 8,
+        "neighbor": "saturn",
+        "cosine_similarity": 0.48572125143867584
+      },
+      {
+        "rank": 9,
+        "neighbor": "steps",
+        "cosine_similarity": 0.4851387015311419
+      },
+      {
+        "rank": 10,
+        "neighbor": "inclined",
+        "cosine_similarity": 0.4806918050573275
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  },
+  "politics": {
+    "figure": "figures/knn_03_politics.png",
+    "mean_top10_cosine": 0.4789908479412793,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "broadcast",
+        "cosine_similarity": 0.5471022377224275
+      },
+      {
+        "rank": 2,
+        "neighbor": "tk",
+        "cosine_similarity": 0.5184215996823948
+      },
+      {
+        "rank": 3,
+        "neighbor": "tokyo",
+        "cosine_similarity": 0.48238703974984243
+      },
+      {
+        "rank": 4,
+        "neighbor": "distribute",
+        "cosine_similarity": 0.4822975819066456
+      },
+      {
+        "rank": 5,
+        "neighbor": "sunstates",
+        "cosine_similarity": 0.469364661483459
+      },
+      {
+        "rank": 6,
+        "neighbor": "cetec",
+        "cosine_similarity": 0.46634846320237633
+      },
+      {
+        "rank": 7,
+        "neighbor": "multibillion",
+        "cosine_similarity": 0.45719154522523653
+      },
+      {
+        "rank": 8,
+        "neighbor": "matures",
+        "cosine_similarity": 0.4559647135684194
+      },
+      {
+        "rank": 9,
+        "neighbor": "symbion",
+        "cosine_similarity": 0.4556291586223587
+      },
+      {
+        "rank": 10,
+        "neighbor": "minimise",
+        "cosine_similarity": 0.45520147824963203
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  },
+  "war": {
+    "figure": "figures/knn_04_war.png",
+    "mean_top10_cosine": 0.47055718332994684,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "distorting",
+        "cosine_similarity": 0.527483781480268
+      },
+      {
+        "rank": 2,
+        "neighbor": "govt",
+        "cosine_similarity": 0.4828337138756161
+      },
+      {
+        "rank": 3,
+        "neighbor": "verging",
+        "cosine_similarity": 0.4758966547764136
+      },
+      {
+        "rank": 4,
+        "neighbor": "wim",
+        "cosine_similarity": 0.4729060611104439
+      },
+      {
+        "rank": 5,
+        "neighbor": "interagency",
+        "cosine_similarity": 0.47133042193720315
+      },
+      {
+        "rank": 6,
+        "neighbor": "nakhimov",
+        "cosine_similarity": 0.4586769622092979
+      },
+      {
+        "rank": 7,
+        "neighbor": "malpractice",
+        "cosine_similarity": 0.4556987490184689
+      },
+      {
+        "rank": 8,
+        "neighbor": "calculating",
+        "cosine_similarity": 0.45489616981147735
+      },
+      {
+        "rank": 9,
+        "neighbor": "purchaser",
+        "cosine_similarity": 0.4544869362150433
+      },
+      {
+        "rank": 10,
+        "neighbor": "membership",
+        "cosine_similarity": 0.4513623828652366
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  }
+}
