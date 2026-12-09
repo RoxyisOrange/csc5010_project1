@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "checks": {
+    "frozen_vector_sha256": true,
+    "all_baseline_files_unchanged": true,
+    "upstream_training_source_unchanged": true,
+    "knn_and_simlex_outputs_unchanged": true,
+    "teacher_materials_unchanged": true,
+    "all_questions_and_headings_parsed": true,
+    "category_heading_line_numbers": true,
+    "original_order_text_and_categories_preserved": true,
+    "lowercase_lookup_and_oov_independently_match": true,
+    "oov_predictions_and_scores_blank": true,
+    "all_valid_predictions_exclude_abc_but_keep_d_eligible": true,
+    "all_scores_and_correct_labels_valid": true,
+    "overall_counts_coverage_and_accuracy_recomputed": true,
+    "special_token_candidate_and_predictions_recorded": true,
+    "fourteen_categories_and_two_groups_present": true,
+    "all_category_and_group_metrics_recomputed": true,
+    "category_group_sums_match_overall": true,
+    "independent_numpy_raw_text_top1_matches": true,
+    "independent_cosines_within_1e_7": true,
+    "ten_random_cases_reproducible_and_match_results": true,
+    "five_semantic_plot_cases_reproducible": true,
+    "plot_vectors_match_raw_source_and_results": true,
+    "two_line_figures_and_duplicate_policy_match": true,
+    "optional_combined_plot_mode_renders": true,
+    "parameterized_entry_without_other_evaluation": true,
+    "evaluation_config_matches_frozen_run": true
+  },
+  "independent_overall": {
+    "total_questions": 19544,
+    "valid_questions": 8591,
+    "oov_questions": 10953,
+    "coverage_fraction": 0.43957224723700367,
+    "correct_predictions": 36,
+    "incorrect_predictions": 8555,
+    "top1_accuracy": 0.004190431847282039
+  },
+  "independent_checked_line_numbers": [
+    19009,
+    7638,
+    1478,
+    14407,
+    12548,
+    6425,
+    16523,
+    10474,
+    19292,
+    11152,
+    16310,
+    15127
+  ],
+  "independent_top1_matches": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "max_abs_independent_cosine_difference": 1.2088091194684125e-08,
+  "max_abs_plot_component_difference_due_to_float32_load": 3.262281418336954e-07,
+  "plot_figure_details": {
+    "figures/capital-common-countries_search.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "figures/capital-common-countries_ground_truth.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "figures/capital-world_search.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "figures/capital-world_ground_truth.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "figures/currency_search.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "figures/currency_ground_truth.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "figures/city-in-state_search.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "figures/city-in-state_ground_truth.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "figures/family_search.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "figures/family_ground_truth.png": {
+      "pixels": [
+        3150,
+        1860
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    }
+  },
+  "baseline_file_count": 71,
+  "changed_baseline_files": [],
+  "formal_vector_sha256": "b6eaa03f3448b81fca78663219d62cc9436149e9c74830f418268c0c997e2036"
+}

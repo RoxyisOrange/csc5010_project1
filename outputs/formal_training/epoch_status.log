@@ -1,0 +1,15 @@
+2026-12-08T17:23:08+08:00 | Epoch 1/10 | Loss=10195.44 | AvgBatchLoss=6.477408 | Batches=1574/1574 | Elapsed=57.519s
+2026-12-08T17:24:08+08:00 | Epoch 2/10 | Loss=8269.75 | AvgBatchLoss=5.253971 | Batches=1574/1574 | Elapsed=59.902s
+2026-12-08T17:25:11+08:00 | Epoch 3/10 | Loss=7717.16 | AvgBatchLoss=4.902897 | Batches=1574/1574 | Elapsed=63.042s
+2026-12-08T17:26:11+08:00 | Epoch 4/10 | Loss=7380.37 | AvgBatchLoss=4.688926 | Batches=1574/1574 | Elapsed=59.465s
+2026-12-08T17:27:08+08:00 | Epoch 5/10 | Loss=7139.75 | AvgBatchLoss=4.536055 | Batches=1574/1574 | Elapsed=57.457s
+2026-12-08T17:28:07+08:00 | Epoch 6/10 | Loss=6952.52 | AvgBatchLoss=4.417103 | Batches=1574/1574 | Elapsed=58.551s
+2026-12-08T17:29:06+08:00 | Epoch 7/10 | Loss=6799.53 | AvgBatchLoss=4.319905 | Batches=1574/1574 | Elapsed=58.580s
+2026-12-08T17:30:05+08:00 | Epoch 8/10 | Loss=6670.21 | AvgBatchLoss=4.237745 | Batches=1574/1574 | Elapsed=58.760s
+2026-12-08T17:31:03+08:00 | Epoch 9/10 | Loss=6558.70 | AvgBatchLoss=4.166900 | Batches=1574/1574 | Elapsed=58.727s
+2026-12-08T17:32:03+08:00 | Epoch 10/10 | Loss=6460.81 | AvgBatchLoss=4.104708 | Batches=1574/1574 | Elapsed=59.161s
+
+Python exit code: 0
+Completed epochs: 10
+End-to-end elapsed seconds: 608.384
+End time: 2026-12-08T17:32:06+08:00

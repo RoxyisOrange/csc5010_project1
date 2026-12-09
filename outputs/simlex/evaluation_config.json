@@ -1,0 +1,30 @@
+{
+  "vector_path": "/Users/Developer/Project1or2/outputs/formal_training/cbow.vec",
+  "vector_sha256": "b6eaa03f3448b81fca78663219d62cc9436149e9c74830f418268c0c997e2036",
+  "expected_vector_sha256": "b6eaa03f3448b81fca78663219d62cc9436149e9c74830f418268c0c997e2036",
+  "data_path": "/Users/Developer/Project1or2/materials/04_evaluation_data/simlex-999.txt",
+  "data_sha256": "405394ffb7d25f6d0e3c041f87c9f27d29dc6b047506769953e85c4523b11685",
+  "output_dir": "/Users/Developer/Project1or2/outputs/simlex",
+  "seed": 225040087,
+  "vocabulary_size": 31081,
+  "embedding_dimension": 64,
+  "vector_load": "original utils.load_pretrained, float32 text parse; widened to float64 for cosine arithmetic",
+  "lookup_rule": "word.lower(), matching the original Reuters training preprocessing; explicit vocabulary membership, no UNK substitution",
+  "device": "cpu",
+  "python_version": "3.11.18",
+  "torch_version": "2.15.0",
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.17.1",
+  "command": [
+    "/opt/anaconda3/envs/ai-cbow/bin/python",
+    "src/evaluate_simlex.py",
+    "--vector-path",
+    "outputs/formal_training/cbow.vec",
+    "--data-path",
+    "materials/04_evaluation_data/simlex-999.txt",
+    "--output-dir",
+    "outputs/simlex",
+    "--seed",
+    "225040087"
+  ]
+}

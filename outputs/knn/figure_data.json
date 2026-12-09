@@ -1,0 +1,246 @@
+{
+  "police": {
+    "figure": "figures/knn_01_police.png",
+    "mean_top10_cosine": 0.4648938290146842,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "sitting",
+        "cosine_similarity": 0.5040348934803839
+      },
+      {
+        "rank": 2,
+        "neighbor": "lion",
+        "cosine_similarity": 0.5028955073839181
+      },
+      {
+        "rank": 3,
+        "neighbor": "particulartly",
+        "cosine_similarity": 0.47125937074025903
+      },
+      {
+        "rank": 4,
+        "neighbor": "freezings",
+        "cosine_similarity": 0.4698730314751923
+      },
+      {
+        "rank": 5,
+        "neighbor": "wednesday",
+        "cosine_similarity": 0.4569084161460932
+      },
+      {
+        "rank": 6,
+        "neighbor": "stirred",
+        "cosine_similarity": 0.45603457113730905
+      },
+      {
+        "rank": 7,
+        "neighbor": "basra",
+        "cosine_similarity": 0.45400814808574763
+      },
+      {
+        "rank": 8,
+        "neighbor": "collaterals",
+        "cosine_similarity": 0.44729079774292635
+      },
+      {
+        "rank": 9,
+        "neighbor": "nickel",
+        "cosine_similarity": 0.4441289977298727
+      },
+      {
+        "rank": 10,
+        "neighbor": "seedlings",
+        "cosine_similarity": 0.44250455622513973
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  },
+  "happy": {
+    "figure": "figures/knn_02_happy.png",
+    "mean_top10_cosine": 0.5121251309526089,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "talking",
+        "cosine_similarity": 0.5853942772443063
+      },
+      {
+        "rank": 2,
+        "neighbor": "icc",
+        "cosine_similarity": 0.5183186323782991
+      },
+      {
+        "rank": 3,
+        "neighbor": "interested",
+        "cosine_similarity": 0.5171249682356012
+      },
+      {
+        "rank": 4,
+        "neighbor": "lengthy",
+        "cosine_similarity": 0.5126837652193035
+      },
+      {
+        "rank": 5,
+        "neighbor": "negotiated",
+        "cosine_similarity": 0.5013654460784053
+      },
+      {
+        "rank": 6,
+        "neighbor": "happened",
+        "cosine_similarity": 0.49858284582676954
+      },
+      {
+        "rank": 7,
+        "neighbor": "hdpe",
+        "cosine_similarity": 0.49783985428764876
+      },
+      {
+        "rank": 8,
+        "neighbor": "threatened",
+        "cosine_similarity": 0.4974572174921688
+      },
+      {
+        "rank": 9,
+        "neighbor": "important",
+        "cosine_similarity": 0.4973202926648355
+      },
+      {
+        "rank": 10,
+        "neighbor": "complied",
+        "cosine_similarity": 0.4951640100987514
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  },
+  "politics": {
+    "figure": "figures/knn_03_politics.png",
+    "mean_top10_cosine": 0.5049168734914111,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "iringa",
+        "cosine_similarity": 0.5433469803605212
+      },
+      {
+        "rank": 2,
+        "neighbor": "tragedy",
+        "cosine_similarity": 0.5243779319268956
+      },
+      {
+        "rank": 3,
+        "neighbor": "refile",
+        "cosine_similarity": 0.5182854651728538
+      },
+      {
+        "rank": 4,
+        "neighbor": "accommodation",
+        "cosine_similarity": 0.5152846737038184
+      },
+      {
+        "rank": 5,
+        "neighbor": "privatization",
+        "cosine_similarity": 0.5043849894740442
+      },
+      {
+        "rank": 6,
+        "neighbor": "hartley",
+        "cosine_similarity": 0.4958777935278462
+      },
+      {
+        "rank": 7,
+        "neighbor": "mcandrews",
+        "cosine_similarity": 0.49525267081160934
+      },
+      {
+        "rank": 8,
+        "neighbor": "troubles",
+        "cosine_similarity": 0.48835094478725705
+      },
+      {
+        "rank": 9,
+        "neighbor": "quickly",
+        "cosine_similarity": 0.4822391154006721
+      },
+      {
+        "rank": 10,
+        "neighbor": "consortium",
+        "cosine_similarity": 0.48176816974859354
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  },
+  "war": {
+    "figure": "figures/knn_04_war.png",
+    "mean_top10_cosine": 0.4875690501336748,
+    "neighbors": [
+      {
+        "rank": 1,
+        "neighbor": "imbalance",
+        "cosine_similarity": 0.5381287083562989
+      },
+      {
+        "rank": 2,
+        "neighbor": "practices",
+        "cosine_similarity": 0.5304979137931637
+      },
+      {
+        "rank": 3,
+        "neighbor": "breakout",
+        "cosine_similarity": 0.5201971205432885
+      },
+      {
+        "rank": 4,
+        "neighbor": "crafting",
+        "cosine_similarity": 0.49434356655711
+      },
+      {
+        "rank": 5,
+        "neighbor": "surplus",
+        "cosine_similarity": 0.48143071763505485
+      },
+      {
+        "rank": 6,
+        "neighbor": "nahayan",
+        "cosine_similarity": 0.47088833904158794
+      },
+      {
+        "rank": 7,
+        "neighbor": "sanctions",
+        "cosine_similarity": 0.4670371321446928
+      },
+      {
+        "rank": 8,
+        "neighbor": "clayton",
+        "cosine_similarity": 0.46056690566496794
+      },
+      {
+        "rank": 9,
+        "neighbor": "disproportionate",
+        "cosine_similarity": 0.45741047927000894
+      },
+      {
+        "rank": 10,
+        "neighbor": "imbalances",
+        "cosine_similarity": 0.45518961833057464
+      }
+    ],
+    "x_axis_limits": [
+      -1.0,
+      1.0
+    ],
+    "dpi": 300
+  }
+}

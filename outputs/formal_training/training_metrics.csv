@@ -1,0 +1,11 @@
+epoch,cumulative_loss,mean_batch_loss,batches,epoch_wall_seconds,timing_method
+1,10195.44,6.477408,1574,57.519,first tqdm output to post-synchronize Loss line
+2,8269.75,5.253971,1574,59.902,first tqdm output to post-synchronize Loss line
+3,7717.16,4.902897,1574,63.042,first tqdm output to post-synchronize Loss line
+4,7380.37,4.688926,1574,59.465,first tqdm output to post-synchronize Loss line
+5,7139.75,4.536055,1574,57.457,first tqdm output to post-synchronize Loss line
+6,6952.52,4.417103,1574,58.551,first tqdm output to post-synchronize Loss line
+7,6799.53,4.319905,1574,58.580,first tqdm output to post-synchronize Loss line
+8,6670.21,4.237745,1574,58.760,first tqdm output to post-synchronize Loss line
+9,6558.70,4.166900,1574,58.727,first tqdm output to post-synchronize Loss line
+10,6460.81,4.104708,1574,59.161,first tqdm output to post-synchronize Loss line

@@ -1,0 +1,38 @@
+Working directory: /Users/Developer/Project1or2
+Command: /opt/anaconda3/envs/ai-cbow/bin/python -u src/evaluate_simlex.py --vector-path outputs/formal_training/cbow.vec --data-path materials/04_evaluation_data/simlex-999.txt --output-dir outputs/simlex --seed 225040087
+PYTHONNOUSERSITE=1
+PYTHONDONTWRITEBYTECODE=1
+Start time: 2026-12-08 20:35:13 CST
+{
+  "vector_sha256": "b6eaa03f3448b81fca78663219d62cc9436149e9c74830f418268c0c997e2036",
+  "total_pairs": 999,
+  "valid_pairs": 680,
+  "oov_pairs": 319,
+  "coverage_percent": 68.06806806806807,
+  "spearman": 0.05671188869196123,
+  "raw_scaled_spearman_difference": 0.0,
+  "sampled_original_line_numbers": [
+    772,
+    324,
+    594,
+    565,
+    730,
+    850,
+    22,
+    645,
+    127,
+    932,
+    320,
+    748,
+    670,
+    785,
+    312,
+    441,
+    907,
+    781,
+    364,
+    497
+  ]
+}
+Exit code: 0
+End time: 2026-12-08 20:35:16 CST

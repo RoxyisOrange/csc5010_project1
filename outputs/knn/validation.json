@@ -1,0 +1,147 @@
+{
+  "passed": true,
+  "checks": {
+    "formal_vector_sha_matches": true,
+    "both_teacher_templates_use_same_50_words": true,
+    "query_coverage_matches": true,
+    "all_50_queries_in_original_order": true,
+    "exactly_490_result_rows": true,
+    "each_valid_query_has_10_neighbors": true,
+    "oov_summary_has_blank_mean": true,
+    "valid_summary_status": true,
+    "ranks_self_duplicates_order_and_bounds": true,
+    "query_means_recomputed": true,
+    "overall_mean_recomputed": true,
+    "coverage_and_denominator": true,
+    "independent_top10_matches": true,
+    "independent_scores_within_1e_7": true,
+    "student_seed_reproduces_sample": true,
+    "all_four_figures_match_csv_and_resolution": true,
+    "upstream_source_hashes_unchanged": true,
+    "teacher_material_copy_unchanged": true,
+    "all_original_material_hashes_unchanged": true,
+    "formal_vector_unchanged_after_evaluation": true
+  },
+  "independent_method": "NumPy float64 dot(query,candidate)/(norm(query)*norm(candidate)) from raw .vec text; lexsort by descending cosine then ascending vocabulary index",
+  "independent_query_seed": 20261208,
+  "independent_checked_queries": [
+    "tell",
+    "quickly",
+    "increase",
+    "play",
+    "lack",
+    "man"
+  ],
+  "independent_top10_exact_matches": {
+    "tell": true,
+    "quickly": true,
+    "increase": true,
+    "play": true,
+    "lack": true,
+    "man": true
+  },
+  "max_abs_independent_similarity_difference": 1.0016344309526914e-08,
+  "recomputed_overall_mean_top10_cosine": 0.4900726362325884,
+  "replayed_sampled_queries": [
+    "police",
+    "happy",
+    "politics",
+    "war"
+  ],
+  "replayed_examined_until_four": [
+    {
+      "original_index_zero_based": 30,
+      "query": "police",
+      "status": "selected"
+    },
+    {
+      "original_index_zero_based": 13,
+      "query": "happy",
+      "status": "selected"
+    },
+    {
+      "original_index_zero_based": 23,
+      "query": "politics",
+      "status": "selected"
+    },
+    {
+      "original_index_zero_based": 22,
+      "query": "war",
+      "status": "selected"
+    }
+  ],
+  "image_details": {
+    "police": {
+      "path": "figures/knn_01_police.png",
+      "pixels": [
+        2850,
+        1890
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "happy": {
+      "path": "figures/knn_02_happy.png",
+      "pixels": [
+        2850,
+        1890
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "politics": {
+      "path": "figures/knn_03_politics.png",
+      "pixels": [
+        2850,
+        1890
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    },
+    "war": {
+      "path": "figures/knn_04_war.png",
+      "pixels": [
+        2850,
+        1890
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "png": true
+    }
+  },
+  "upstream_source_hash_checks": {
+    "src/cbow.py": true,
+    "src/utils.py": true,
+    "src/vocab.py": true,
+    "src/LICENSE": true
+  },
+  "original_material_hash_checks": {
+    "originals/analogical reasoning task.txt": true,
+    "originals/analogical reasoning template.py": true,
+    "originals/Analogy Reasoning Evaluation details.docx": true,
+    "originals/Analogy Reasoning Evaluation details.pdf": true,
+    "originals/evaluateCD.py": true,
+    "originals/K-Nearest Neighbour template.py": true,
+    "originals/Project 1 and 2  Evaluations.pdf": true,
+    "originals/Project_1_and_2_evaluation_Yue_Lin.pdf": true,
+    "originals/projects1and2-details.pdf": true,
+    "originals/Read Me.txt": true,
+    "originals/simlex-999 golden standard template.py": true,
+    "originals/simlex-999 golden standard templateLLY.py": true,
+    "originals/simlex-999.txt": true,
+    "originals/Transformer.zip": true,
+    "originals/yue_evaluation_results.zip": true
+  },
+  "formal_vector_sha256": "b6eaa03f3448b81fca78663219d62cc9436149e9c74830f418268c0c997e2036"
+}

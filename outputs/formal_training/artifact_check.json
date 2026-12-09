@@ -1,0 +1,54 @@
+{
+  "training_data": {
+    "documents": 10788,
+    "sentences": 54716,
+    "raw_tokens_from_reuters_words": 1720901,
+    "tokens_read_by_source": 1720917,
+    "training_vocab_size": 31081,
+    "cbow_samples": 1611527,
+    "batch_size": 1024,
+    "batches_per_epoch": 1574
+  },
+  "model": {
+    "embedding_dimension": 64,
+    "parameter_counts": {
+      "embeddings.weight": 1989184,
+      "output.weight": 1989184,
+      "output.bias": 31081
+    },
+    "total_parameters": 4009449
+  },
+  "vector_file": {
+    "declared_rows": 31081,
+    "actual_rows": 31081,
+    "dimension": 64,
+    "unique_tokens": 31081,
+    "duplicate_tokens": 0,
+    "rows_with_nan_or_inf": 0,
+    "all_zero_vectors": 0,
+    "format_errors": [],
+    "format_error_count": 0,
+    "header_matches_rows": true,
+    "sha256": "b6eaa03f3448b81fca78663219d62cc9436149e9c74830f418268c0c997e2036",
+    "original_loader_vocab_size": 31081,
+    "original_loader_tensor_shape": [
+      31081,
+      64
+    ],
+    "original_loader_all_finite": true,
+    "value_min": -6.127399921417236,
+    "value_max": 6.267399787902832,
+    "vector_norm_min": 5.51864767074585,
+    "vector_norm_max": 18.134624481201172,
+    "training_vocab_order_matches_artifact": true,
+    "original_loader_matches_header": true
+  },
+  "knn_query_coverage_only": {
+    "teacher_query_count": 50,
+    "unique_teacher_queries": 50,
+    "present": 49,
+    "missing": [
+      "realm"
+    ]
+  }
+}

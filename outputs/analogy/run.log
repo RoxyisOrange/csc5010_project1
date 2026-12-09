@@ -1,0 +1,44 @@
+Working directory: /Users/Developer/Project1or2
+Command: /opt/anaconda3/envs/ai-cbow/bin/python -u src/evaluate_analogy.py --vector-path outputs/formal_training/cbow.vec --data-path "materials/04_evaluation_data/analogical reasoning task.txt" --output-dir outputs/analogy --seed 225040087
+PYTHONNOUSERSITE=1
+PYTHONDONTWRITEBYTECODE=1
+MPLBACKEND=Agg
+MPLCONFIGDIR=/private/tmp/ai-cbow-mplconfig
+XDG_CACHE_HOME=/private/tmp/ai-cbow-xdg-cache
+Start time: 2026-12-08 21:38:14 CST
+Evaluable questions: 8591; CPU search batches: 68
+Search batch 20/68 complete
+Search batch 40/68 complete
+Search batch 60/68 complete
+Search batch 68/68 complete
+{
+  "vector_sha256": "b6eaa03f3448b81fca78663219d62cc9436149e9c74830f418268c0c997e2036",
+  "total_questions": 19544,
+  "valid_questions": 8591,
+  "oov_questions": 10953,
+  "coverage_fraction": 0.43957224723700367,
+  "correct_predictions": 36,
+  "top1_accuracy": 0.004190431847282039,
+  "sampled_line_numbers": [
+    17070,
+    9442,
+    14411,
+    13784,
+    16402,
+    426,
+    15168,
+    5457,
+    9383,
+    16666
+  ],
+  "plot_cases": {
+    "capital-common-countries": 382,
+    "capital-world": 1627,
+    "currency": 5360,
+    "city-in-state": 8179,
+    "family": 8582
+  },
+  "figure_count": 10
+}
+Exit code: 0
+End time: 2026-12-08 21:38:18 CST

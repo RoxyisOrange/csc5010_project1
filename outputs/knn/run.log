@@ -1,0 +1,45 @@
+Working directory: /Users/Developer/Project1or2
+Command: /opt/anaconda3/envs/ai-cbow/bin/python -u src/evaluate_knn.py
+PYTHONNOUSERSITE=1
+MPLBACKEND=Agg
+MPLCONFIGDIR=/private/tmp/ai-cbow-mplconfig
+Start time: 2026-12-08 20:09:56 CST
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/mac/.cache/fontconfig
+	/Users/mac/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/mac/.cache/fontconfig
+	/Users/mac/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/mac/.cache/fontconfig
+	/Users/mac/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
+{
+  "formal_vector_sha256": "b6eaa03f3448b81fca78663219d62cc9436149e9c74830f418268c0c997e2036",
+  "valid_queries": 49,
+  "oov_queries": [
+    "realm"
+  ],
+  "neighbor_records": 490,
+  "overall_mean_top10_cosine": 0.4900726362325884,
+  "sampled_queries": [
+    "police",
+    "happy",
+    "politics",
+    "war"
+  ],
+  "figures": [
+    "figures/knn_01_police.png",
+    "figures/knn_02_happy.png",
+    "figures/knn_03_politics.png",
+    "figures/knn_04_war.png"
+  ]
+}
+Exit code: 0
+End time: 2026-12-08 20:10:19 CST
